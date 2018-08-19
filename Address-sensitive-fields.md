@@ -18,3 +18,15 @@ The following fields and accessors are address-sensitive:
 * * `PackedFields`
 * * `FieldDescList`
 * * `MethodDescChunkList`
+
+* `IHeapObject`
+* * `Header`
+
+* `HeapObject`
+* * `Header`
+
+* `ArrayObject`
+* * `Header`
+
+* `StringObject`
+* * `Header`
