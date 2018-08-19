@@ -4,12 +4,11 @@ The following fields and accessors are address-sensitive:
 
 * `FieldDesc`
 * * `MethodTableOfEnclosingClass`
-* * `Name`
 * * `Size`
+* * `FieldInfo` (for retrieving the FieldInfo)
 
 * `MethodDesc`
-* * `Name`
-* * `Function`
+* * `MethodInfo` (for retrieving the MethodInfo)
 
 * `MethodTable`
 * * `Canon`
