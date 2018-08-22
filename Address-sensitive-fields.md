@@ -9,6 +9,7 @@ The following fields and accessors are address-sensitive:
 
 * `MethodDesc`
 * * `MethodInfo` (for retrieving the MethodInfo)
+* * `SizeOf`
 
 * `MethodTable`
 * * `Canon`
