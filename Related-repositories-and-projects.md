@@ -1,4 +1,4 @@
-# PDBs / PE / Symbols
+# PDB / PE / Symbols
 
 * [PeNet](https://github.com/secana/PeNet)
 * [symstore](https://github.com/dotnet/symstore)
