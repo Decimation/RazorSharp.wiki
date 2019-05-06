@@ -12,6 +12,11 @@
 * [microsoft-pdb](https://github.com/Microsoft/microsoft-pdb)
 * [PDB-Downloader](https://github.com/rajkumar-rangaraj/PDB-Downloader)
 
+# Inspection
+
+* [ObjectLayoutInspector](https://github.com/SergeyTeplyakov/ObjectLayoutInspector)
+* [SharpLab](https://github.com/ashmind/SharpLab)
+
 # Low-level
 
 * [SharpUtils](https://github.com/IllidanS4/SharpUtils)
