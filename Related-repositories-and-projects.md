@@ -24,3 +24,7 @@
 # CLR
 
 * [coreclr](https://github.com/dotnet/coreclr)
+
+# Debugging
+
+* [CLR MD](https://github.com/microsoft/clrmd)
